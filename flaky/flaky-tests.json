@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T18:07:21.634946+00:00",
+  "generated_at": "2026-12-02T00:57:33.001447+00:00",
   "analysis_period": {
-    "start": "2026-01-27",
+    "start": "2026-02-04",
     "end": "2026-02-04",
-    "runs_analyzed": 11
+    "runs_analyzed": 6
   },
   "summary": {
     "total_tests": 0,

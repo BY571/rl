@@ -1,4 +1,4 @@
-# Flaky Test Report - 2026-11-30
+# Flaky Test Report - 2026-12-02
 
 ## Summary
 
@@ -6,7 +6,7 @@
 - **Newly flaky** (last 7 days): 0
 - **Resolved**: 0
 - **Total tests analyzed**: 0
-- **CI runs analyzed**: 11
+- **CI runs analyzed**: 6
 
 ---
 
@@ -25,4 +25,4 @@ All tests are passing consistently.
 
 ---
 
-*Generated at 2026-11-30T18:07:21.634946+00:00*
+*Generated at 2026-12-02T00:57:33.001447+00:00*
